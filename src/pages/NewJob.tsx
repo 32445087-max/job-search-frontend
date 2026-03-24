@@ -8,7 +8,7 @@ import Main from "../components/NewJob/Main";
 // Propsは常にオブジェクトで渡されるから、オブジェクトで定義した。
 
 // type Props = {
-//     setJobs:React.Dispatch<React.SetStateAction<Job[]>>;
+//   setJobs: React.Dispatch<React.SetStateAction<Job[]>>;
 // };
 //     // TS内部では<>の中身は型を書く。このことをジェネリクスという。
 //     // React：Reactというライブラリを今使っているが、そのReact本体のこと。
@@ -17,7 +17,7 @@ import Main from "../components/NewJob/Main";
 //     // Dispatchは「更新用関数そのものの型」、SetStateActionは「その関数に渡してよい値の型」。
 
 
-// // ここでの{}は、分割代入。
+// ここでの{}は、分割代入。
 // const NewJob = ({setJobs}: Props) => {
     // 引数{setJobs}の型はProps。
 

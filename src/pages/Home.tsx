@@ -13,8 +13,8 @@ import { useEffect } from "react";
 //     contentsJobs:Job[];
 // }
 
-// const Home = (props:Props) => {
 const Home = () => {
+// const Home = () => {
     // 下returnまで
       // const jobs = props.contentsJobs;
       const [jobs, setJobs] = useState<Job[]>([]);
